@@ -1,0 +1,16 @@
+# requirements.txt — MVP3: Senja Music Visualizer — Milestone 3.1
+# Mac Studio M1 Max | Apple Silicon MPS | Python 3.10
+#
+# NOTE: Do NOT install these into apple_ai conda env.
+# A1111 manages its own environment via webui.sh.
+# These are for standalone verification/utility scripts only (verify_mps.py, parseq_parser.py etc.)
+#
+# Install with:
+#   pip install -r requirements.txt
+# -----------------------------------------------------------------------
+
+# Core — required for verify_mps.py
+torch>=2.0.0          # must be Apple Silicon MPS build (installed via A1111 or conda)
+
+# Required for parseq_parser.py (Milestone 3.2)
+python-dotenv>=1.0.0  # .env loading
